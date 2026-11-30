@@ -1,0 +1,203 @@
+Hacking Tracks
+
+w1sdom - best low level hacker in indonesia -  the best hardware hacker in indonesia
+
+"hacker nomor satu di indonesia karena menjadi puncak riset security terdalam di indonesia"
+
+hiatus == I'm on hiatus == I've scaled back my hacktivity to focus more on my businesses.
+
+doesn't mean I stopped hacking at all.
+
+===============some tracks are hidden for privacy==========================
+
+1996
+learnt electronic and soldering some circuits, the circuits were provided
+by my electronics teacher
+
+1998-2001 
+- modifying 16 bit asm virus and spread the virus in his school lab
+- learnt 16 bit asm code & C
+- debugged a time bomb virus using debug.exe & changed the timer
+- analyzed some 16 bit virus routines such as mbr infections, floppy disk infections,
+  .com & .exe file infections
+
+2001
+- analyzed some c exploits
+- for the first time, learn pascal, php, java script, html 
+- spread virus in my university computer lab
+- for the the first time - wrote an exploit
+- dizzy dailying at sdf public access unix system
+
+2002
+- for the first time - hacked a server
+- used trojan horse sometimes
+- wrote more exploits
+
+2003
+- for the first time, hacked some hackers's server using massal social engineering 
+  - by creating a security forum, code the forum script by himself alone. The password
+    column in the database was not encrypted
+  - hacked more servers
+  - wrote more exploits
+  - for the first time, joined a hacker group named solhack
+ 
+2004
+- analyzed glibc source codes
+- hacked money game website
+  reasons : they scammed so many people in indonesia
+
+
+2005-2007
+--------->> hiatus
+
+2008
+- share some hacking tools
+- hacked more servers
+- took down a hacker server
+
+2009
+- hacked an us hacker's server
+  reasons : those hackers bullied me
+- hacked more servers
+- share more hacking tools
+- take down an indian hacker's server
+  reasons : those hackers bullied me
+- wrote priv linux kernel exploits (null pointer deref)
+
+2010
+- for the first time - publish something for packetstormsecurity
+- share more hacking tools
+- hacked a malaysian hacker's server
+  reasons : war between indonesian and malaysian hacker
+- for the first time, analyzed mac os source code -> I saw mostly some userland parts were derived from bsd
+- wrote priv linux kernel exploits (null pointer deref)
+
+2011
+- hacked an indonesian hacker's server ---> nyubicrew
+  reasons : those hackers bullied me
+- share more hacking tools
+- wrote more exploits
+- analyzed polkit source code 
+- analyzed apache source code
+
+
+2012
+- wrote more hacking tools
+- wrote more exploits
+- hacked more servers
+- for the first time, I do research on freebsd kernel rootkit
+
+2013
+- invented some novel hacking techniques
+- invented some novel low level exploitation techniques
+- took down a hacker server
+- played some win 32 bit PE reverse engineering
+- hacked an indonesian hacker server : yogyacarderlink 
+  reason : the carders were bullied me
+  https://linuxsec.org/2013/01/yogyacarderlink-kena-deface-lagi.html
+  I used different nickname : d4r3d3v1l.
+  Did it alone, no team actually..
+  
+- hacked a fake hacker : antihackerlink
+  reason : the fake hackers were bullied me
+- built some electronics projects & some robots
+- for the first time, built a hacker robot
+- indonesian domain registrar intrusion
+  ---> all .id tld belongs to me and my friend
+- malaysian domain registrar intrusion
+  ---> all .my tld belongs to me and my friend-
+- hacked some isp(s)  
+- hacked more servers
+- legal pentest(s)
+  - ict (xl)
+  - ksei
+  - psdg indonesia
+  - and so many more ...
+- discovered some low level vulnerabilities
+
+2014
+- hacked some terrorist website (isis operation related)
+- wrote linux kernel rootkit
+- hacked more servers
+
+2015
+- hacked more servers & some isp(s)
+- analyzed more c source(s)
+- coded more hacking tools
+
+2016
+- legal pentest -> idnplay --> on site in philiphine
+- more legal pentests
+
+2017
+- built wifi hacking devices
+- researches : satellite security, frequencies 
+- share some open source projects in c for linux, freebsd & openbsd
+  --------actually I built for x64,x86 and arm32, but the arm32 code redacted.
+- singtel isp intrusion
+  means : 
+  I can control large chunk of internet traffic in indonesia
+  
+  you know geovedi ? he said he can control internet traffic in indonesia by satellite hacking,
+  that's completely wrong, satellites are for remote area only.
+  if you want to control large chunk of internet traffic in indonesia.
+  you own singtel !!!
+  
+  unfortunetly, I lost my access to singtel now.
+  
+  
+- hacked more server
+- wrote more private exploits & rootkits
+
+-2018-2022
+--------->> tracks are hidden 
+
+2023
+- wrote more exploits
+- wrote more rootkits
+- angakasapura server intrusion
+- large gambling platform intrusion
+
+2024-2025
+--------->> tracks are hidden 
+
+2026
+- discovered some low level daemon vulnerabilities
+- discovered some linux kernel vulnerabilities
+- inventing novel linux kernel exploitation techniques
+- intrusion into philiphine isp
+- intrusion into huawei cloud
+- hacked some servers
+- published a paper for phrack : 
+https://phrack.org/issues/73/uaf-exploitation-in-the-sheaves-era#article
+
+antonius (w1sdom) was the first hacker from indonesia who published his linux kernel security
+research for phrack.
+
+uaf exploitation in the sheaves covers about novel linux kernel 7 slub sheaves based use after free
+exploitation techniques.
+
+----> inventing new techniques for low level exploitation means : wizard level hacker
+
+hacker levels : 
+
+Tingkatan kasta hacker :
+
+1. lamer
+2. script kiddies
+3. developed kiddies
+4. semi elite
+5. elite
+6. wizard
+
+keterangan tentang tingkatan wizard : Mampu menciptakan teknik hacking yang belum pernah ada di dunia ini (the inventor), mampu menciptakan revolusi teknologi baru (the creator) 
+
+"Phrack is the oldest and arguably the most prestigious underground hacking magazine in the world, first published in 1985. Being accepted as a Phrack writer is widely regarded as one of the highest honors in the hacker community."
+
+"the best hacker ever born in indonesia"
+low level security researcher based in indonesia
+hardware hacker based in indonesia
+the best hacker in indonesia
+hacker terhebat di indonesia
+hacker terbaik di indonesia
+hacker nomor 1 di indonesia
